@@ -1,0 +1,25 @@
+{
+  "name": "zukei-no-machi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/pages/build.mjs && vite build",
+    "build:file": "vite build --mode file",
+    "test": "vitest run",
+    "voice": "node scripts/voice/collect.mjs",
+    "furigana": "node scripts/furigana/build.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "kuromoji": "^0.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
