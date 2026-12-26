@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 宝さがし作図隊：青い 設計図の 上の コンパスと、宝の ×じるし -->
+  <rect width="64" height="64" rx="14" fill="#14406E"/>
+  <path d="M27 15 L13 49" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M27 15 L39 43" fill="none" stroke="#FF9F3A" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="27" cy="15" r="8" fill="#FFD25E"/>
+  <path d="M43 42 L55 54 M55 42 L43 54" fill="none" stroke="#14406E" stroke-width="12" stroke-linecap="round"/>
+  <path d="M43 42 L55 54 M55 42 L43 54" fill="none" stroke="#FF5A5F" stroke-width="7" stroke-linecap="round"/>
+</svg>
